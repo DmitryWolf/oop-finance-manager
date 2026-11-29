@@ -1,0 +1,10 @@
+/target/
+/data/
+/exports/
+/.idea/
+/.vscode/
+*.iml
+*.class
+__pycache__/
+*.pyc
+.DS_Store
