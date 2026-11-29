@@ -231,17 +231,17 @@ class ConsoleAppTest {
 
     @ParameterizedTest
     @ValueSource(strings = {
-            "income 100 Salary --date 2026-11-01 --date 2026-11-02",
-            "income 100 Salary --note one --note two", "income 100 Salary --unknown value",
-            "income 100 Salary --date", "income 100 Salary --date 2026-02-30",
-            "income 100 Salary --date 1899-12-31", "income 100 Salary --date 2026-1-01",
-            "report --from 2026-11-01 --from 2026-11-02", "report --categories",
-            "report --categories Salary --categories Salary", "report --unknown value", "report extra",
-            "report --categories=Salary --categories Salary", "report --from=2026-11-01 --from 2026-11-02",
-            "report --unknown=value", "report --categories=", "income 100 Salary --note=one --note two",
-            "history --to 2026-11-20 --to 2026-11-21", "transfer bob 10 --note one --note two",
-            "transfer bob 10 --date 2026-11-01", "export-csv", "category add other Name", "budget set Food",
-            "income 0 Salary", "income 1.001 Salary", "income 1e3 Salary", "expense -1 Food"
+        "income 100 Salary --date 2026-11-01 --date 2026-11-02",
+        "income 100 Salary --note one --note two", "income 100 Salary --unknown value",
+        "income 100 Salary --date", "income 100 Salary --date 2026-02-30",
+        "income 100 Salary --date 1899-12-31", "income 100 Salary --date 2026-1-01",
+        "report --from 2026-11-01 --from 2026-11-02", "report --categories",
+        "report --categories Salary --categories Salary", "report --unknown value", "report extra",
+        "report --categories=Salary --categories Salary", "report --from=2026-11-01 --from 2026-11-02",
+        "report --unknown=value", "report --categories=", "income 100 Salary --note=one --note two",
+        "history --to 2026-11-20 --to 2026-11-21", "transfer bob 10 --note one --note two",
+        "transfer bob 10 --date 2026-11-01", "export-csv", "category add other Name", "budget set Food",
+        "income 0 Salary", "income 1.001 Salary", "income 1e3 Salary", "expense -1 Food"
     })
     void rejectsMalformedParametersWithoutAddingOperations(String command) {
         authenticate();

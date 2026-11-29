@@ -157,7 +157,7 @@ class JsonStateRepositoryTest {
 
     @ParameterizedTest
     @ValueSource(strings = {"", " ", "null", "[]", "{", "{} {}", "{unquoted:1}",
-            "{\"schemaVersion\":1,\"schemaVersion\":1,\"accounts\":[]}"})
+        "{\"schemaVersion\":1,\"schemaVersion\":1,\"accounts\":[]}"})
     void malformedFilesAreNeverSilentlyReset(String content) throws IOException {
         Path file = directory.resolve("finance.json");
         Files.writeString(file, content);

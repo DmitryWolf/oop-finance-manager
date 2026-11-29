@@ -57,8 +57,8 @@ class Pbkdf2PasswordHasherTest {
     @ParameterizedTest
     @NullAndEmptySource
     @ValueSource(strings = {"plain-password", "wrong$600000$salt$hash", "pbkdf2-sha256$1$AA==$AA==",
-            "pbkdf2-sha256$999999999$AA==$AA==", "pbkdf2-sha256$600000$!$!",
-            "pbkdf2-sha256$600000$AA==$AA==", "pbkdf2-sha256$0600000$AA==$AA=="})
+        "pbkdf2-sha256$999999999$AA==$AA==", "pbkdf2-sha256$600000$!$!",
+        "pbkdf2-sha256$600000$AA==$AA==", "pbkdf2-sha256$0600000$AA==$AA=="})
     void malformedStoredHashesAreRejectedWithoutExpensiveDerivation(String hash) {
         assertFalse(hasher.verify(PASSWORD.toCharArray(), hash));
     }
